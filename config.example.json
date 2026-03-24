@@ -1,0 +1,17 @@
+{
+  "check_interval": 30,
+  "fail_threshold": 3,
+  "check_port": 22,
+  "nodes": [
+    {
+      "name": "Node-1 (Production)",
+      "host": "203.0.113.10",
+      "port": 22
+    },
+    {
+      "name": "Node-2 (Staging)",
+      "host": "203.0.113.11",
+      "port": 22
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*_venv/
+
+# Secrets / environment
+.env
+.env.local
+
+# Local config with real hosts/tokens (use config.example.json)
+config.json
+
+# Logs
+*.log
+log.txt
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
